@@ -1,0 +1,279 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html><head>
+<title>Static Call Graph - [.\Objects\FrontBoostV100.axf]</title></head>
+<body><HR>
+<H1>Static Call Graph for image .\Objects\FrontBoostV100.axf</H1><HR>
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060960: Last Updated: Tue Jun 18 09:15:45 2024
+<BR><P>
+<H3>Maximum Stack Usage =         16 bytes + Unknown(Untraceable Function Pointers)</H3><H3>
+Call chain for Maximum Stack Depth:</H3>
+Main &rArr; PwmApp &rArr; PwmOnOffControl
+<P>
+<H3>
+Function Pointers
+</H3><UL>
+ <LI><a href="#[2]">ADC_IRQHandler</a> from startup.o(RESET) referenced from startup.o(RESET)
+ <LI><a href="#[4]">AdcInt</a> from main.o(MainSection) referenced from startup.o(RESET)
+ <LI><a href="#[5]">FaultInt</a> from main.o(MainSection) referenced from startup.o(RESET)
+ <LI><a href="#[3]">Main</a> from main.o(MainSection) referenced from startup.o(RESET)
+ <LI><a href="#[1]">PWM_FAULT_IRQHandler</a> from startup.o(RESET) referenced from startup.o(RESET)
+ <LI><a href="#[6]">Reset_Handler</a> from startup.o(RESET) referenced from startup.o(RESET)
+</UL>
+<P>
+<H3>
+Global Symbols
+</H3>
+<P><STRONG><a name="[6]"></a>Reset_Handler</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, startup.o(RESET))
+
+<P><STRONG><a name="[2]"></a>ADC_IRQHandler</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, startup.o(RESET))
+<BR>[Address Reference Count : 1]<UL><LI> startup.o(RESET)
+</UL>
+<P><STRONG><a name="[1]"></a>PWM_FAULT_IRQHandler</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, startup.o(RESET))
+<BR>[Address Reference Count : 1]<UL><LI> startup.o(RESET)
+</UL>
+<P><STRONG><a name="[3]"></a>Main</STRONG> (Thumb, 102 bytes, Stack size 0 bytes, main.o(MainSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = Main &rArr; PwmApp &rArr; PwmOnOffControl
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartApp
+<LI><a href="#[e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmApp
+<LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+<LI><a href="#[a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyApp
+<LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Initialize
+<LI><a href="#[b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FanApp
+<LI><a href="#[8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisPlayApp
+<LI><a href="#[9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcApp
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup.o(RESET)
+</UL>
+<P><STRONG><a name="[4]"></a>AdcInt</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, main.o(MainSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = AdcInt &rArr; SentReceData
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SentReceData
+<LI><a href="#[10]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmInt
+<LI><a href="#[f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcSample
+<LI><a href="#[11]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcFilter
+<LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysClockCount
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup.o(RESET)
+</UL>
+<P><STRONG><a name="[5]"></a>FaultInt</STRONG> (Thumb, 204 bytes, Stack size 0 bytes, main.o(MainSection))
+<BR>[Address Reference Count : 1]<UL><LI> startup.o(RESET)
+</UL>
+<P><STRONG><a name="[7]"></a>Initialize</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, initialize.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = Initialize &rArr; McuInitialize
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+<LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[f]"></a>AdcSample</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, adc.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcInt
+</UL>
+
+<P><STRONG><a name="[11]"></a>AdcFilter</STRONG> (Thumb, 160 bytes, Stack size 0 bytes, adc.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcInt
+</UL>
+
+<P><STRONG><a name="[9]"></a>AdcApp</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, adc.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[16]"></a>KeyInitialize</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, key.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+
+<P><STRONG><a name="[a]"></a>KeyApp</STRONG> (Thumb, 98 bytes, Stack size 8 bytes, key.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = KeyApp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[22]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyScanf
+<LI><a href="#[23]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyProcess
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[17]"></a>FanInitialize</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, fan.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+
+<P><STRONG><a name="[b]"></a>FanApp</STRONG> (Thumb, 126 bytes, Stack size 0 bytes, fan.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[18]"></a>PwmInitialize</STRONG> (Thumb, 74 bytes, Stack size 0 bytes, pwm.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmOnOffControl
+<LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+
+<P><STRONG><a name="[e]"></a>PwmApp</STRONG> (Thumb, 8 bytes, Stack size 8 bytes, pwm.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = PwmApp &rArr; PwmOnOffControl
+</UL>
+<BR>[Calls]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmOnOffControl
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[10]"></a>PwmInt</STRONG> (Thumb, 114 bytes, Stack size 0 bytes, pwm.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcInt
+</UL>
+
+<P><STRONG><a name="[12]"></a>SentReceData</STRONG> (Thumb, 236 bytes, Stack size 8 bytes, uart.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SentReceData
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcInt
+</UL>
+
+<P><STRONG><a name="[c]"></a>UartApp</STRONG> (Thumb, 94 bytes, Stack size 8 bytes, uart.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = UartApp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ReceDataProcess
+<LI><a href="#[26]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SentDataSetup
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[19]"></a>ProtectInitialize</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+
+<P><STRONG><a name="[d]"></a>ProtectApp</STRONG> (Thumb, 62 bytes, Stack size 8 bytes, protect.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = ProtectApp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;IinDetect
+<LI><a href="#[29]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DCbusDetect
+<LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TempDetect
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartDetect
+<LI><a href="#[2c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlaveErrDetect
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlaveVbusDetect
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+
+<P><STRONG><a name="[15]"></a>DisPlayInitialize</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, display.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AppInitialize
+</UL>
+
+<P><STRONG><a name="[8]"></a>DisPlayApp</STRONG> (Thumb, 282 bytes, Stack size 8 bytes, display.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = DisPlayApp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main
+</UL>
+<P>
+<H3>
+Local Symbols
+</H3>
+<P><STRONG><a name="[13]"></a>SysClockCount</STRONG> (Thumb, 220 bytes, Stack size 0 bytes, main.o(MainSection))
+<BR><BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AdcInt
+</UL>
+
+<P><STRONG><a name="[14]"></a>AppInitialize</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, initialize.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = AppInitialize
+</UL>
+<BR>[Calls]<UL><LI><a href="#[18]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmInitialize
+<LI><a href="#[19]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectInitialize
+<LI><a href="#[16]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyInitialize
+<LI><a href="#[17]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FanInitialize
+<LI><a href="#[15]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisPlayInitialize
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Initialize
+</UL>
+
+<P><STRONG><a name="[21]"></a>NvicInitialize</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[20]"></a>McuUartInit</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1f]"></a>McuPWMInit</STRONG> (Thumb, 138 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1e]"></a>McuAdcInit</STRONG> (Thumb, 116 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1d]"></a>McuIoCfgInit</STRONG> (Thumb, 84 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1c]"></a>McuGpioInit</STRONG> (Thumb, 68 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1b]"></a>McuSysClockInit</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, initialize.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuInitialize
+</UL>
+
+<P><STRONG><a name="[1a]"></a>McuInitialize</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, initialize.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = McuInitialize
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuSysClockInit
+<LI><a href="#[1c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuGpioInit
+<LI><a href="#[1d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuIoCfgInit
+<LI><a href="#[1e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuAdcInit
+<LI><a href="#[1f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuPWMInit
+<LI><a href="#[20]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;McuUartInit
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvicInitialize
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Initialize
+</UL>
+
+<P><STRONG><a name="[23]"></a>KeyProcess</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, key.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyApp
+</UL>
+
+<P><STRONG><a name="[22]"></a>KeyScanf</STRONG> (Thumb, 132 bytes, Stack size 0 bytes, key.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyApp
+</UL>
+
+<P><STRONG><a name="[25]"></a>SoftStart</STRONG> (Thumb, 126 bytes, Stack size 0 bytes, pwm.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmOnOffControl
+</UL>
+
+<P><STRONG><a name="[24]"></a>PwmOnOffControl</STRONG> (Thumb, 310 bytes, Stack size 8 bytes, pwm.o(UserSection))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = PwmOnOffControl
+</UL>
+<BR>[Calls]<UL><LI><a href="#[25]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SoftStart
+<LI><a href="#[18]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmInitialize
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PwmApp
+</UL>
+
+<P><STRONG><a name="[26]"></a>SentDataSetup</STRONG> (Thumb, 188 bytes, Stack size 0 bytes, uart.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartApp
+</UL>
+
+<P><STRONG><a name="[27]"></a>ReceDataProcess</STRONG> (Thumb, 132 bytes, Stack size 0 bytes, uart.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartApp
+</UL>
+
+<P><STRONG><a name="[2d]"></a>SlaveVbusDetect</STRONG> (Thumb, 168 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+
+<P><STRONG><a name="[2c]"></a>SlaveErrDetect</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+
+<P><STRONG><a name="[2b]"></a>UartDetect</STRONG> (Thumb, 64 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+
+<P><STRONG><a name="[2a]"></a>TempDetect</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+
+<P><STRONG><a name="[29]"></a>DCbusDetect</STRONG> (Thumb, 178 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+
+<P><STRONG><a name="[28]"></a>IinDetect</STRONG> (Thumb, 106 bytes, Stack size 0 bytes, protect.o(UserSection))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProtectApp
+</UL>
+<P>
+<H3>
+Undefined Global Symbols
+</H3><HR></body></html>

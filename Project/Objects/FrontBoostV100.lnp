@@ -1,0 +1,15 @@
+--cpu Cortex-M0
+".\objects\startup.o"
+".\objects\main.o"
+".\objects\initialize.o"
+".\objects\adc.o"
+".\objects\key.o"
+".\objects\fan.o"
+".\objects\pwm.o"
+".\objects\uart.o"
+".\objects\protect.o"
+".\objects\display.o"
+--strict --scatter "..\Scatter\Boot_Mcu_030.sct"
+--entry Reset_Handler --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\FrontBoostV100.map" -o .\Objects\FrontBoostV100.axf

@@ -1,0 +1,51 @@
+Dependencies for Project 'FrontBoost', Target 'FrontBoost': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCompiler_506
+F (..\Source\Startup.s)(0x664B3B18)(--cpu Cortex-M0 --li -g --apcs=interwork -ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 537" --pd "ARMCM0 SETA 1"--list .\listings\startup.lst --xref -o .\objects\startup.o --depend .\objects\startup.d)
+F (..\Source\main.c)(0x664B3B18)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\Source\..\Include\main.h)(0x664B3B1D)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Initialize.c)(0x664B3B19)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\initialize.o --omf_browse .\objects\initialize.crf --depend .\objects\initialize.d)
+I (..\Source\..\Include\Initialize.h)(0x664B3B1E)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Adc.c)(0x664B3B19)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (..\Source\..\Include\Adc.h)(0x664B3B20)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Key.c)(0x664B3B18)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (..\Source\..\Include\Key.h)(0x664B3B1D)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Fan.c)(0x664B3B19)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\fan.o --omf_browse .\objects\fan.crf --depend .\objects\fan.d)
+I (..\Source\..\Include\Fan.h)(0x664B3B1E)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Pwm.c)(0x664B3B17)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\pwm.o --omf_browse .\objects\pwm.crf --depend .\objects\pwm.d)
+I (..\Source\..\Include\Pwm.h)(0x664B3B1C)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Uart.c)(0x664B3B18)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (..\Source\..\Include\Uart.h)(0x664B3B1C)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+F (..\Source\Protect.c)(0x664B3B18)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\protect.o --omf_browse .\objects\protect.crf --depend .\objects\protect.d)
+I (..\Source\..\Include\Protect.h)(0x664B3B1C)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+F (..\Source\DisPlay.c)(0x664B3B19)(--c99 -c --cpu Cortex-M0 --li -g -O0 --apcs=interwork --split_sections-ID:\Users\123580\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-ID:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="537" -DARMCM0-o .\objects\display.o --omf_browse .\objects\display.crf --depend .\objects\display.d)
+I (..\Source\..\Include\DisPlay.h)(0x664B3B1E)
+I (..\Source\..\Include\..\Include\Define.h)(0x664B3B1F)
+I (..\Source\..\Include\..\Include\Device.h)(0x664B3B1F)
+F (..\Include\Define.h)(0x664B3B1F)()
+F (..\Include\Device.h)(0x664B3B1F)()
+F (..\Include\Initialize.h)(0x664B3B1E)()
+F (..\Include\main.h)(0x664B3B1D)()
+F (..\Include\Adc.h)(0x664B3B20)()
+F (..\Include\Key.h)(0x664B3B1D)()
+F (..\Include\Fan.h)(0x664B3B1E)()
+F (..\Include\Pwm.h)(0x664B3B1C)()
+F (..\Include\Uart.h)(0x664B3B1C)()
+F (..\Include\Protect.h)(0x664B3B1C)()
+F (..\Include\DisPlay.h)(0x664B3B1E)()
+F (..\readme\ReadMe.txt)(0x664B3B1A)()
